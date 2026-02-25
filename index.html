@@ -1,0 +1,1207 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Free Live Training: Get 15 Upwork Clients in 90 Days | UpMatch</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <style>
+    *, *::before, *::after { box-sizing: border-box; }
+
+    :root {
+      --deep:         #1a0a3e;
+      --deep-mid:     #2d1b69;
+      --deep-light:   #3d2a85;
+      --purple:       #7c3aed;
+      --purple-bright:#9461f7;
+      --purple-muted: #5b21b6;
+      --teal:         #0dd3c8;
+      --teal-muted:   #0ab5ab;
+      --white:        #ffffff;
+      --light:        #f8f6ff;
+      --text-dark:    #0f0a1a;
+      --text-mid:     #3d3557;
+      --text-muted:   #6b6490;
+      --border:       #e5e2f0;
+    }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      font-family: 'Inter', -apple-system, sans-serif;
+      background: var(--white);
+      color: var(--text-dark);
+      font-size: 16px;
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+      text-rendering: optimizeLegibility;
+      overflow-x: hidden;
+    }
+
+    /* ── TOPBAR ─────────────────────────────────────── */
+    .topbar {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background: var(--deep);
+      border-bottom: 1px solid rgba(125,58,237,0.3);
+      padding: 0.65rem 1.5rem;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 1.5rem;
+      flex-wrap: wrap;
+    }
+
+    .topbar p {
+      font-size: 0.8rem;
+      font-weight: 500;
+      color: rgba(255,255,255,0.85);
+      letter-spacing: 0.01em;
+    }
+
+    .topbar p span { color: var(--teal); font-weight: 700; }
+
+    .topbar-cta {
+      font-size: 0.75rem;
+      font-weight: 700;
+      background: var(--purple);
+      color: #fff;
+      padding: 0.4rem 1rem;
+      border-radius: 100px;
+      text-decoration: none;
+      letter-spacing: 0.02em;
+      transition: background 0.15s;
+      white-space: nowrap;
+    }
+    .topbar-cta:hover { background: var(--purple-bright); }
+
+    /* ── NAV ─────────────────────────────────────────── */
+    nav {
+      background: var(--deep);
+      padding: 1rem 2rem;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    .nav-logo {
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+      text-decoration: none;
+    }
+
+    .nav-logo-icon {
+      width: 30px;
+      height: 30px;
+      background: linear-gradient(135deg, var(--teal), var(--purple));
+      border-radius: 7px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .nav-logo-text {
+      font-size: 1.1rem;
+      font-weight: 800;
+      color: #fff;
+      letter-spacing: -0.03em;
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 2rem;
+    }
+
+    .nav-links a {
+      font-size: 0.82rem;
+      color: rgba(255,255,255,0.55);
+      text-decoration: none;
+      transition: color 0.15s;
+    }
+    .nav-links a:hover { color: #fff; }
+    .nav-links a.active { color: var(--teal); font-weight: 600; }
+
+    /* ── HERO ─────────────────────────────────────────── */
+    .hero {
+      position: relative;
+      background: var(--deep);
+      overflow: hidden;
+      padding: 5rem 2rem;
+    }
+
+    .hero::before {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background-image:
+        radial-gradient(ellipse at 65% 0%, rgba(125,58,237,0.25) 0%, transparent 55%),
+        radial-gradient(ellipse at 0% 100%, rgba(13,211,200,0.08) 0%, transparent 50%);
+      z-index: 0;
+    }
+
+    .hero::after {
+      content: '';
+      position: absolute;
+      inset: 0;
+      opacity: 0.035;
+      background-image: url("data:image/svg+xml,%3Csvg width='40' height='40' viewBox='0 0 40 40' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M0 0h40v1H0zM0 0v40h1V0z' fill='%23ffffff'/%3E%3C/svg%3E");
+      z-index: 0;
+    }
+
+    .hero-inner {
+      position: relative;
+      z-index: 1;
+      max-width: 1100px;
+      margin: 0 auto;
+      display: grid;
+      grid-template-columns: 1fr 420px;
+      gap: 4rem;
+      align-items: center;
+    }
+
+    .hero-label {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      font-size: 0.72rem;
+      font-weight: 700;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--teal);
+      border: 1px solid rgba(13,211,200,0.3);
+      background: rgba(13,211,200,0.07);
+      padding: 0.35rem 0.85rem;
+      border-radius: 100px;
+      margin-bottom: 1.5rem;
+    }
+
+    .hero-label::before {
+      content: '';
+      width: 6px;
+      height: 6px;
+      background: var(--teal);
+      border-radius: 50%;
+      animation: pulse-dot 2s ease-in-out infinite;
+    }
+
+    @keyframes pulse-dot {
+      0%, 100% { opacity: 1; transform: scale(1); }
+      50%       { opacity: 0.5; transform: scale(0.8); }
+    }
+
+    .hero h1 {
+      font-size: clamp(2rem, 4vw, 3.1rem);
+      font-weight: 800;
+      color: #fff;
+      line-height: 1.1;
+      letter-spacing: -0.03em;
+      margin-bottom: 1.25rem;
+    }
+
+    .hero h1 em {
+      font-style: normal;
+      color: var(--teal);
+    }
+
+    .hero-sub {
+      font-size: 1rem;
+      color: rgba(255,255,255,0.6);
+      line-height: 1.7;
+      margin-bottom: 2rem;
+      max-width: 500px;
+    }
+
+    .event-badges {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.6rem;
+      margin-bottom: 2rem;
+    }
+
+    .badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.4rem;
+      font-size: 0.75rem;
+      font-weight: 600;
+      color: rgba(255,255,255,0.9);
+      background: rgba(255,255,255,0.06);
+      border: 1px solid rgba(255,255,255,0.1);
+      padding: 0.4rem 0.85rem;
+      border-radius: 6px;
+    }
+
+    .badge svg { color: var(--teal); flex-shrink: 0; }
+
+    .btn-register {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      background: var(--purple);
+      color: #fff;
+      font-size: 1rem;
+      font-weight: 700;
+      padding: 1rem 2rem;
+      border-radius: 8px;
+      text-decoration: none;
+      letter-spacing: -0.01em;
+      transition: background 0.15s, transform 0.15s;
+      border: none;
+      cursor: pointer;
+    }
+    .btn-register:hover { background: var(--purple-bright); transform: translateY(-1px); }
+
+    .hero-seats {
+      font-size: 0.75rem;
+      color: rgba(255,255,255,0.35);
+      margin-top: 0.75rem;
+    }
+
+    /* ── REGISTRATION CARD ───────────────────────────── */
+    .reg-card {
+      background: #fff;
+      border-radius: 14px;
+      padding: 2rem;
+      box-shadow: 0 20px 60px rgba(0,0,0,0.4);
+    }
+
+    .reg-card h3 {
+      font-size: 1rem;
+      font-weight: 700;
+      color: var(--text-dark);
+      letter-spacing: -0.02em;
+      margin-bottom: 0.25rem;
+    }
+
+    .reg-card > p {
+      font-size: 0.78rem;
+      color: var(--text-muted);
+      margin-bottom: 1.5rem;
+    }
+
+    .form-row {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 0.75rem;
+    }
+
+    .form-group {
+      display: flex;
+      flex-direction: column;
+      gap: 0.35rem;
+    }
+
+    .form-group label {
+      font-size: 0.72rem;
+      font-weight: 600;
+      color: var(--text-mid);
+      letter-spacing: 0.02em;
+    }
+
+    .form-group input,
+    .form-group select {
+      padding: 0.65rem 0.85rem;
+      border: 1px solid var(--border);
+      border-radius: 7px;
+      font-size: 0.85rem;
+      font-family: inherit;
+      color: var(--text-dark);
+      background: #fff;
+      transition: border-color 0.15s;
+      outline: none;
+      width: 100%;
+    }
+
+    .form-group input:focus,
+    .form-group select:focus {
+      border-color: var(--purple);
+      box-shadow: 0 0 0 3px rgba(124,58,237,0.1);
+    }
+
+    .form-full { grid-column: 1 / -1; }
+
+    .btn-submit {
+      width: 100%;
+      padding: 0.9rem;
+      background: var(--purple);
+      color: #fff;
+      font-size: 0.95rem;
+      font-weight: 700;
+      border: none;
+      border-radius: 8px;
+      cursor: pointer;
+      margin-top: 1rem;
+      font-family: inherit;
+      transition: background 0.15s;
+      letter-spacing: -0.01em;
+    }
+    .btn-submit:hover { background: var(--purple-bright); }
+
+    .form-trust {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.4rem;
+      margin-top: 0.75rem;
+      font-size: 0.7rem;
+      color: var(--text-muted);
+    }
+
+    /* ── SECTION BASE ────────────────────────────────── */
+    .section {
+      padding: 5rem 2rem;
+    }
+
+    .section-inner {
+      max-width: 1100px;
+      margin: 0 auto;
+    }
+
+    .section-label {
+      font-size: 0.7rem;
+      font-weight: 700;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--purple);
+      margin-bottom: 0.75rem;
+    }
+
+    .section-title {
+      font-size: clamp(1.75rem, 3vw, 2.5rem);
+      font-weight: 800;
+      color: var(--text-dark);
+      letter-spacing: -0.035em;
+      line-height: 1.1;
+      margin-bottom: 1rem;
+    }
+
+    .section-sub {
+      font-size: 1rem;
+      color: var(--text-muted);
+      line-height: 1.7;
+      max-width: 560px;
+    }
+
+    /* ── STATS BAR ───────────────────────────────────── */
+    .stats-bar {
+      background: var(--deep-mid);
+      padding: 1.75rem 2rem;
+    }
+
+    .stats-inner {
+      max-width: 1100px;
+      margin: 0 auto;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 0;
+    }
+
+    .stat-item {
+      display: flex;
+      align-items: center;
+      gap: 0.75rem;
+      padding: 0 2.5rem;
+      border-right: 1px solid rgba(255,255,255,0.1);
+    }
+
+    .stat-item:last-child { border-right: none; }
+
+    .stat-num {
+      font-size: 1.5rem;
+      font-weight: 800;
+      color: var(--teal);
+      letter-spacing: -0.04em;
+      line-height: 1;
+    }
+
+    .stat-label {
+      font-size: 0.75rem;
+      color: rgba(255,255,255,0.55);
+      line-height: 1.4;
+      max-width: 120px;
+    }
+
+    /* ── LEARN CARDS ─────────────────────────────────── */
+    .learn-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 1.25rem;
+      margin-top: 3rem;
+    }
+
+    .learn-card {
+      background: var(--light);
+      border-radius: 12px;
+      padding: 2rem;
+      display: flex;
+      gap: 1.25rem;
+      align-items: flex-start;
+      transition: box-shadow 0.2s;
+      border: 1px solid rgba(124,58,237,0.08);
+    }
+
+    .learn-card:hover {
+      box-shadow: 0 8px 30px rgba(124,58,237,0.1);
+    }
+
+    .learn-icon {
+      width: 48px;
+      height: 48px;
+      background: var(--deep);
+      border-radius: 10px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      color: var(--teal);
+    }
+
+    .learn-card h4 {
+      font-size: 0.95rem;
+      font-weight: 700;
+      color: var(--text-dark);
+      letter-spacing: -0.02em;
+      margin-bottom: 0.4rem;
+    }
+
+    .learn-card p {
+      font-size: 0.82rem;
+      color: var(--text-muted);
+      line-height: 1.65;
+    }
+
+    /* ── HOST ────────────────────────────────────────── */
+    .host-section {
+      background: var(--deep);
+    }
+
+    .host-card {
+      background: rgba(255,255,255,0.05);
+      border: 1px solid rgba(255,255,255,0.08);
+      border-radius: 12px;
+      padding: 2.5rem;
+      text-align: center;
+    }
+
+    .host-photo {
+      width: 96px;
+      height: 96px;
+      border-radius: 50%;
+      background: var(--deep-light);
+      margin: 0 auto 1rem;
+      overflow: hidden;
+      border: 2px solid rgba(13,211,200,0.35);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.8rem;
+      font-weight: 700;
+      color: var(--teal);
+    }
+
+    .host-school {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.35rem;
+      font-size: 0.68rem;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--teal);
+      background: rgba(13,211,200,0.1);
+      border: 1px solid rgba(13,211,200,0.2);
+      padding: 0.25rem 0.65rem;
+      border-radius: 100px;
+      margin-bottom: 0.75rem;
+    }
+
+    .host-card h4 {
+      font-size: 1.2rem;
+      font-weight: 700;
+      color: #fff;
+      letter-spacing: -0.02em;
+      margin-bottom: 0.3rem;
+    }
+
+    .host-title {
+      font-size: 0.78rem;
+      color: rgba(255,255,255,0.45);
+      margin-bottom: 1rem;
+    }
+
+    .host-card p {
+      font-size: 0.85rem;
+      color: rgba(255,255,255,0.55);
+      line-height: 1.7;
+      max-width: 480px;
+      margin: 0 auto;
+    }
+
+    /* ── TESTIMONIALS ────────────────────────────────── */
+    .testimonials-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 1.25rem;
+      margin-top: 3rem;
+    }
+
+    .testi-card {
+      background: #fff;
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 1.75rem;
+    }
+
+    .testi-stars {
+      display: flex;
+      gap: 0.2rem;
+      margin-bottom: 1rem;
+    }
+
+    .star { color: #f59e0b; font-size: 0.9rem; }
+
+    .testi-card p {
+      font-size: 0.85rem;
+      color: var(--text-mid);
+      line-height: 1.7;
+      margin-bottom: 1.25rem;
+      font-style: italic;
+    }
+
+    .testi-author {
+      display: flex;
+      align-items: center;
+      gap: 0.75rem;
+    }
+
+    .testi-avatar {
+      width: 36px;
+      height: 36px;
+      border-radius: 50%;
+      background: var(--deep-mid);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 0.75rem;
+      font-weight: 700;
+      color: var(--teal);
+      flex-shrink: 0;
+    }
+
+    .testi-name {
+      font-size: 0.82rem;
+      font-weight: 700;
+      color: var(--text-dark);
+    }
+
+    .testi-meta {
+      font-size: 0.72rem;
+      color: var(--text-muted);
+    }
+
+    /* ── FOR YOU SECTION ─────────────────────────────── */
+    .for-you-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 2rem;
+      margin-top: 3rem;
+    }
+
+    .for-you-col {
+      border-radius: 12px;
+      padding: 2rem;
+    }
+
+    .for-you-col.yes { background: rgba(124,58,237,0.05); border: 1px solid rgba(124,58,237,0.2); }
+    .for-you-col.no  { background: #fafafa; border: 1px solid var(--border); }
+
+    .for-you-col h4 {
+      font-size: 0.9rem;
+      font-weight: 800;
+      letter-spacing: -0.02em;
+      margin-bottom: 1.25rem;
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+    }
+
+    .for-you-col.yes h4 { color: var(--purple-muted); }
+    .for-you-col.no h4  { color: var(--text-muted); }
+
+    .check-list {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 0.75rem;
+    }
+
+    .check-list li {
+      font-size: 0.85rem;
+      color: var(--text-mid);
+      display: flex;
+      align-items: flex-start;
+      gap: 0.6rem;
+      line-height: 1.5;
+    }
+
+    .check-list li .icon { flex-shrink: 0; margin-top: 0.1rem; }
+
+    /* ── GUARANTEE ───────────────────────────────────── */
+    .guarantee {
+      background: linear-gradient(135deg, var(--deep-mid) 0%, var(--deep-light) 100%);
+      border: 1px solid rgba(13,211,200,0.2);
+      border-radius: 16px;
+      padding: 2.5rem 3rem;
+      display: flex;
+      align-items: center;
+      gap: 2rem;
+      margin-top: 4rem;
+    }
+
+    .guarantee-icon {
+      width: 72px;
+      height: 72px;
+      background: rgba(13,211,200,0.12);
+      border: 2px solid rgba(13,211,200,0.3);
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      color: var(--teal);
+    }
+
+    .guarantee h3 {
+      font-size: 1.15rem;
+      font-weight: 800;
+      color: #fff;
+      letter-spacing: -0.025em;
+      margin-bottom: 0.4rem;
+    }
+
+    .guarantee p {
+      font-size: 0.85rem;
+      color: rgba(255,255,255,0.55);
+      line-height: 1.65;
+    }
+
+    /* ── FINAL CTA ───────────────────────────────────── */
+    .final-cta {
+      position: relative;
+      overflow: hidden;
+      background: var(--deep);
+    }
+
+    .final-cta::before {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background:
+        radial-gradient(ellipse at 50% 0%, rgba(124,58,237,0.3) 0%, transparent 60%),
+        radial-gradient(ellipse at 80% 100%, rgba(13,211,200,0.08) 0%, transparent 50%);
+    }
+
+    .final-cta-inner {
+      position: relative;
+      z-index: 1;
+      max-width: 680px;
+      margin: 0 auto;
+      text-align: center;
+    }
+
+    .final-cta h2 {
+      font-size: clamp(1.75rem, 3vw, 2.5rem);
+      font-weight: 800;
+      color: #fff;
+      letter-spacing: -0.035em;
+      line-height: 1.1;
+      margin-bottom: 1rem;
+    }
+
+    .final-cta p {
+      font-size: 0.95rem;
+      color: rgba(255,255,255,0.55);
+      margin-bottom: 2.5rem;
+      line-height: 1.7;
+    }
+
+    /* ── FOOTER ──────────────────────────────────────── */
+    footer {
+      background: var(--deep);
+      border-top: 1px solid rgba(255,255,255,0.06);
+      padding: 2rem;
+    }
+
+    .footer-inner {
+      max-width: 1100px;
+      margin: 0 auto;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 1rem;
+    }
+
+    .footer-logo {
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+    }
+
+    .footer-logo-icon {
+      width: 22px;
+      height: 22px;
+      background: linear-gradient(135deg, var(--teal), var(--purple));
+      border-radius: 5px;
+    }
+
+    .footer-logo-text {
+      font-size: 1rem;
+      font-weight: 800;
+      color: #fff;
+      letter-spacing: -0.02em;
+    }
+
+    .footer-copy {
+      font-size: 0.72rem;
+      color: rgba(255,255,255,0.3);
+    }
+
+    .footer-links {
+      display: flex;
+      gap: 1.5rem;
+    }
+
+    .footer-links a {
+      font-size: 0.72rem;
+      color: rgba(255,255,255,0.3);
+      text-decoration: none;
+      transition: color 0.15s;
+    }
+    .footer-links a:hover { color: rgba(255,255,255,0.65); }
+
+    /* ── RESPONSIVE ──────────────────────────────────── */
+    @media (max-width: 900px) {
+      .hero-inner { grid-template-columns: 1fr; gap: 3rem; }
+      .reg-card { max-width: 500px; }
+      .learn-grid { grid-template-columns: 1fr; }
+      .testimonials-grid { grid-template-columns: 1fr 1fr; }
+      .for-you-grid { grid-template-columns: 1fr; }
+      .stat-item { padding: 0.75rem 1.5rem; border-right: none; border-bottom: 1px solid rgba(255,255,255,0.1); }
+      .stat-item:last-child { border-bottom: none; }
+      .stats-inner { flex-direction: column; align-items: flex-start; }
+      .guarantee { flex-direction: column; text-align: center; gap: 1.25rem; padding: 2rem; }
+    }
+
+    @media (max-width: 600px) {
+      nav { padding: 0.75rem 1.25rem; }
+      .nav-links { display: none; }
+      .hero { padding: 3rem 1.25rem; }
+      .section { padding: 3.5rem 1.25rem; }
+      .testimonials-grid { grid-template-columns: 1fr; }
+      .form-row { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- ══ TOPBAR ════════════════════════════════════════ -->
+  <div class="topbar">
+    <p>Free Live Training — <span>Limited seats available.</span> Claim yours before it fills up.</p>
+    <a href="#register" class="topbar-cta">Save My Seat →</a>
+  </div>
+
+  <!-- ══ NAV ══════════════════════════════════════════ -->
+  <nav>
+    <a href="#" class="nav-logo">
+      <div class="nav-logo-icon">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.5"><path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"/></svg>
+      </div>
+      <span class="nav-logo-text">UpMatch</span>
+    </a>
+    <div class="nav-links">
+      <a href="#">Home</a>
+      <a href="#">How It Works</a>
+      <a href="#">Results</a>
+      <a href="#register" class="active">Join the Training</a>
+    </div>
+  </nav>
+
+  <!-- ══ HERO ══════════════════════════════════════════ -->
+  <section class="hero">
+    <div class="hero-inner">
+
+      <!-- Left -->
+      <div>
+        <div class="hero-label">Free Live Training</div>
+        <h1>
+          Get Your First<br>
+          <em>15 Upwork Clients</em><br>
+          in 90 Days — Guaranteed
+        </h1>
+        <p class="hero-sub">
+          Join us for a free 60-minute training where we reveal the exact DFY Upwork acquisition system we use to fill our clients' pipelines — without cold pitching, guessing, or wasting months figuring it out.
+        </p>
+
+        <div class="event-badges">
+          <div class="badge">
+            <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></svg>
+            Thursday, March 20, 2025
+          </div>
+          <div class="badge">
+            <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>
+            60 Minutes
+          </div>
+          <div class="badge">
+            <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+            100% Free
+          </div>
+          <div class="badge">
+            <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M21 15a2 2 0 01-2 2H7l-4 4V5a2 2 0 012-2h14a2 2 0 012 2z"/></svg>
+            Live Q&amp;A
+          </div>
+        </div>
+
+        <a href="#register" class="btn-register">
+          Reserve My Free Spot
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+        </a>
+        <p class="hero-seats">Capped at 150 seats. 112 already registered.</p>
+      </div>
+
+      <!-- Right — Registration Card -->
+      <div class="reg-card" id="register">
+        <h3>Save Your Seat — It's Free</h3>
+        <p>Enter your details and we'll send the training link before we go live.</p>
+        <form onsubmit="return false;">
+          <div class="form-row">
+            <div class="form-group">
+              <label>First Name</label>
+              <input type="text" placeholder="Alex">
+            </div>
+            <div class="form-group">
+              <label>Last Name</label>
+              <input type="text" placeholder="Rivera">
+            </div>
+            <div class="form-group form-full">
+              <label>Email Address</label>
+              <input type="email" placeholder="alex@email.com">
+            </div>
+            <div class="form-group form-full">
+              <label>Phone Number</label>
+              <input type="tel" placeholder="+1 (555) 000-0000">
+            </div>
+            <div class="form-group form-full">
+              <label>Your Current Monthly Revenue</label>
+              <select>
+                <option value="" disabled selected>Select range</option>
+                <option>Just starting out ($0)</option>
+                <option>$1k – $3k / month</option>
+                <option>$3k – $10k / month</option>
+                <option>$10k+ / month</option>
+              </select>
+            </div>
+          </div>
+          <button class="btn-submit" type="submit">Reserve My Free Spot →</button>
+          <div class="form-trust">
+            <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+            No spam. Your info is 100% secure with us.
+          </div>
+        </form>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ══ STATS BAR ══════════════════════════════════════ -->
+  <div class="stats-bar">
+    <div class="stats-inner">
+      <div class="stat-item">
+        <div>
+          <div class="stat-num">15</div>
+          <div class="stat-label">Clients guaranteed in 90 days</div>
+        </div>
+      </div>
+      <div class="stat-item">
+        <div>
+          <div class="stat-num">500+</div>
+          <div class="stat-label">Freelancers and agencies scaled</div>
+        </div>
+      </div>
+      <div class="stat-item">
+        <div>
+          <div class="stat-num">DFY</div>
+          <div class="stat-label">Done-for-you Upwork outreach system</div>
+        </div>
+      </div>
+      <div class="stat-item">
+        <div>
+          <div class="stat-num">$0</div>
+          <div class="stat-label">Upfront ad spend required to start</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ══ WHAT YOU'LL LEARN ══════════════════════════════ -->
+  <section class="section" style="background: #fff;">
+    <div class="section-inner">
+      <div class="section-label">In This Training</div>
+      <h2 class="section-title">In 60 minutes, you'll walk away knowing:</h2>
+      <p class="section-sub">The real system behind consistent Upwork client acquisition — straight from the team that manages it for 500+ freelancers and agencies every month.</p>
+
+      <div class="learn-grid">
+
+        <div class="learn-card">
+          <div class="learn-icon">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 11l3 3L22 4"/><path d="M21 12v7a2 2 0 01-2 2H5a2 2 0 01-2-2V5a2 2 0 012-2h11"/></svg>
+          </div>
+          <div>
+            <h4>The Exact DFY System We Use to Book 15 Clients</h4>
+            <p>We'll walk through the step-by-step acquisition system that fills pipelines without you doing the outreach — and why it works when everything else feels like a grind.</p>
+          </div>
+        </div>
+
+        <div class="learn-card">
+          <div class="learn-icon">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M12 8v4l3 3"/></svg>
+          </div>
+          <div>
+            <h4>Why Most Freelancers Never Break $5k/Month on Upwork</h4>
+            <p>The positioning and profile mistakes that silently kill your chances — and the quick fixes that unlock consistent inbound leads without chasing every job post.</p>
+          </div>
+        </div>
+
+        <div class="learn-card">
+          <div class="learn-icon">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17 21v-2a4 4 0 00-4-4H5a4 4 0 00-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 00-3-3.87"/><path d="M16 3.13a4 4 0 010 7.75"/></svg>
+          </div>
+          <div>
+            <h4>How to Close Clients Without Hard Selling</h4>
+            <p>The conversation framework our team uses to turn interested leads into paying clients on the first call — so you spend time doing the work, not chasing prospects.</p>
+          </div>
+        </div>
+
+        <div class="learn-card">
+          <div class="learn-icon">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 20h9"/><path d="M16.5 3.5a2.121 2.121 0 013 3L7 19l-4 1 1-4L16.5 3.5z"/></svg>
+          </div>
+          <div>
+            <h4>Live Q&amp;A: Ask Us Anything About Upwork Growth</h4>
+            <p>Bring your specific situation. We'll answer questions live about your niche, your profile, your pricing — the real answers most "Upwork gurus" never give.</p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ══ MEET YOUR HOST ════════════════════════════════ -->
+  <section class="section host-section">
+    <div class="section-inner">
+      <div class="section-label" style="color: var(--teal); text-align: center;">Your Host</div>
+      <h2 class="section-title" style="color: #fff; text-align: center;">Presented by the founder.</h2>
+      <p class="section-sub" style="color: rgba(255,255,255,0.5); margin: 0 auto; text-align: center;">
+        Not a coach with a course. The person who built the system — and uses it every day to fill pipelines for 500+ freelancers and agencies worldwide.
+      </p>
+
+      <div style="margin-top: 3rem; display: flex; justify-content: center;">
+        <div class="host-card" style="max-width: 560px; width: 100%;">
+          <div class="host-photo">A</div>
+          <div class="host-school">Founder</div>
+          <h4>Ali</h4>
+          <p class="host-title">Founder & CEO, UpMatch</p>
+          <p>Ali built UpMatch after cracking the Upwork client acquisition code himself — scaling to the top 1% of earners on the platform before turning that system into a done-for-you service. He's now helped 500+ freelancers and agencies add predictable revenue without cold pitching or chasing job posts.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══ TESTIMONIALS ═══════════════════════════════════ -->
+  <section class="section" style="background: var(--light);">
+    <div class="section-inner">
+      <div class="section-label">What Clients Are Saying</div>
+      <h2 class="section-title">Real freelancers. Real results.</h2>
+
+      <div class="testimonials-grid">
+
+        <div class="testi-card">
+          <div class="testi-stars">
+            <span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span>
+          </div>
+          <p>"I went from struggling to land $500 projects to booking three $4,000 retainers in my first 60 days. The DFY outreach system genuinely does what they say it does."</p>
+          <div class="testi-author">
+            <div class="testi-avatar">TM</div>
+            <div>
+              <div class="testi-name">Tyler M.</div>
+              <div class="testi-meta">Freelance Web Developer</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="testi-card">
+          <div class="testi-stars">
+            <span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span>
+          </div>
+          <p>"I was skeptical about the 15-client guarantee but they delivered 18 qualified leads in my first 90 days. My agency went from $8k to $27k MRR. Legitimately life-changing."</p>
+          <div class="testi-author">
+            <div class="testi-avatar">AN</div>
+            <div>
+              <div class="testi-name">Anika N.</div>
+              <div class="testi-meta">Digital Marketing Agency Owner</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="testi-card">
+          <div class="testi-stars">
+            <span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span>
+          </div>
+          <p>"The free training alone was worth clearing my schedule for. I fixed my profile in one afternoon and started getting unsolicited invites within a week. Just go."</p>
+          <div class="testi-author">
+            <div class="testi-avatar">CR</div>
+            <div>
+              <div class="testi-name">Carlos R.</div>
+              <div class="testi-meta">Freelance Copywriter</div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ══ WHO THIS IS FOR ════════════════════════════════ -->
+  <section class="section" style="background: #fff;">
+    <div class="section-inner">
+      <div class="section-label">Is This For You</div>
+      <h2 class="section-title">This training is built for you if...</h2>
+
+      <div class="for-you-grid">
+
+        <div class="for-you-col yes">
+          <h4>
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M20 6L9 17l-5-5"/></svg>
+            You'll get a lot from this
+          </h4>
+          <ul class="check-list">
+            <li>
+              <svg class="icon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#7c3aed" stroke-width="2.5"><path d="M20 6L9 17l-5-5"/></svg>
+              You're a freelancer or agency owner on Upwork (or trying to get on it)
+            </li>
+            <li>
+              <svg class="icon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#7c3aed" stroke-width="2.5"><path d="M20 6L9 17l-5-5"/></svg>
+              You want consistent, predictable client flow — not feast-or-famine cycles
+            </li>
+            <li>
+              <svg class="icon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#7c3aed" stroke-width="2.5"><path d="M20 6L9 17l-5-5"/></svg>
+              You've tried posting proposals and aren't getting the results you expected
+            </li>
+            <li>
+              <svg class="icon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#7c3aed" stroke-width="2.5"><path d="M20 6L9 17l-5-5"/></svg>
+              You want a done-for-you system that works while you focus on delivery
+            </li>
+            <li>
+              <svg class="icon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#7c3aed" stroke-width="2.5"><path d="M20 6L9 17l-5-5"/></svg>
+              You're serious about growing to $10k/month or beyond on the platform
+            </li>
+          </ul>
+        </div>
+
+        <div class="for-you-col no">
+          <h4>
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M18 6L6 18M6 6l12 12"/></svg>
+            This probably isn't for you if...
+          </h4>
+          <ul class="check-list">
+            <li>
+              <svg class="icon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#9ca3af" stroke-width="2.5"><path d="M18 6L6 18M6 6l12 12"/></svg>
+              You're not open to changing your current Upwork approach at all
+            </li>
+            <li>
+              <svg class="icon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#9ca3af" stroke-width="2.5"><path d="M18 6L6 18M6 6l12 12"/></svg>
+              You already have more clients than you can handle and a full pipeline
+            </li>
+            <li>
+              <svg class="icon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#9ca3af" stroke-width="2.5"><path d="M18 6L6 18M6 6l12 12"/></svg>
+              You're looking for a get-rich-quick shortcut with no service to offer
+            </li>
+          </ul>
+        </div>
+
+      </div>
+
+      <!-- Guarantee Banner -->
+      <div class="guarantee">
+        <div class="guarantee-icon">
+          <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+        </div>
+        <div>
+          <h3>The UpMatch 15-Client Guarantee</h3>
+          <p>If you join our DFY program after this training and we don't deliver at least 15 qualified Upwork clients in your first 90 days, we work for free until we do. No fine print. No excuses. We only win when you win.</p>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ══ FINAL CTA ══════════════════════════════════════ -->
+  <section class="section final-cta">
+    <div class="final-cta-inner">
+      <div class="section-label" style="color: var(--teal); text-align: center; margin-bottom: 1rem;">One Last Thing</div>
+      <h2>Your next 15 clients are already on Upwork.</h2>
+      <p>The only question is whether you have the system to reach them. Join us for 60 minutes and leave with a clear plan to fill your pipeline — starting this week.</p>
+
+      <div class="event-badges" style="justify-content: center; margin-bottom: 2rem;">
+        <div class="badge">Thursday, March 20, 2025</div>
+        <div class="badge">60 Minutes</div>
+        <div class="badge">Free to Attend</div>
+      </div>
+
+      <a href="#register" class="btn-register" style="font-size: 1.05rem; padding: 1.1rem 2.5rem;">
+        Reserve My Spot Now
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+      </a>
+      <p style="color: rgba(255,255,255,0.25); font-size: 0.75rem; margin-top: 1rem;">Free to attend. No credit card required.</p>
+    </div>
+  </section>
+
+  <!-- ══ FOOTER ═════════════════════════════════════════ -->
+  <footer>
+    <div class="footer-inner">
+      <div class="footer-logo">
+        <div class="footer-logo-icon"></div>
+        <span class="footer-logo-text">UpMatch</span>
+      </div>
+      <span class="footer-copy">© 2025 UpMatch. All rights reserved.</span>
+      <div class="footer-links">
+        <a href="#">Privacy Policy</a>
+        <a href="#">Terms of Service</a>
+        <a href="#">Contact</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    document.querySelectorAll('a[href^="#"]').forEach(a => {
+      a.addEventListener('click', e => {
+        const id = a.getAttribute('href').slice(1);
+        const el = document.getElementById(id);
+        if (el) {
+          e.preventDefault();
+          el.scrollIntoView({ behavior: 'smooth', block: 'start' });
+        }
+      });
+    });
+  </script>
+
+</body>
+</html>
